@@ -4,7 +4,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://drjainshealthclinic.in'),
-  title: 'Dr Jinal Jain | Family Doctor & Health Clinic in Baner',
+  title: 'Dr Jain’s Family Health Center | Family Physician in Baner, Pune',
   description: 'Visit Dr Jain’s Family Health Center in Baner, Pune for family medicine, diabetes care and comprehensive healthcare consultation.',
   alternates: { canonical: '/' },
   openGraph: {
@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: 'https://drjainshealthclinic.in/',
     siteName: "Dr Jain's Family Health Center",
-    title: 'Dr Jinal Jain | Family Doctor & Health Clinic in Baner',
+    title: 'Dr Jain’s Family Health Center | Family Physician in Baner, Pune',
     description: 'Family medicine, diabetes care and comprehensive healthcare consultation in Baner, Pune.',
   },
-  twitter: { card: 'summary_large_image', title: 'Dr Jinal Jain | Family Doctor & Health Clinic in Baner', description: 'Family medicine and healthcare consultation in Baner, Pune.' },
+  twitter: { card: 'summary_large_image', title: 'Dr Jain’s Family Health Center | Family Physician in Baner, Pune', description: 'Family medicine and healthcare consultation in Baner, Pune.' },
   generator: 'Next.js',
   icons: {
     icon: [

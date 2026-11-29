@@ -189,6 +189,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .form-heading h3 { margin: 0 0 5px; color: var(--navy); font-size: 16px; }
 .form-heading p { margin: 0; color: #7b8a99; font-size: 11px; }
 .form-card form { display: flex; flex-direction: column; gap: 15px; }
+.direct-contact-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
+.direct-contact-actions .form-disclaimer { margin-top: 3px; }
+.map-placeholder { transition: border-color .2s, transform .2s; }
+.map-placeholder:hover { border-color: #8db4d1; transform: translateY(-2px); }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .form-card label { display: flex; flex-direction: column; gap: 7px; color: #314c66; font-size: 11px; font-weight: 700; }
 .form-card input, .form-card textarea { width: 100%; min-height: 43px; padding: 11px 12px; border: 1px solid #dce5ed; border-radius: 7px; background: white; color: var(--heading); font-size: 12px; font-weight: 400; outline: none; }
