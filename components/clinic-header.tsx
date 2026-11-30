@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, HeartHandshake, Menu, X } from 'lucide-react'
 import { clinic } from '@/lib/clinic-content'
-import { AnnouncementBar, ContactLink } from '@/components/clinic-interactions'
+import { ContactLink } from '@/components/clinic-interactions'
 
 const links = [
   ['The doctor', '#doctor'],
@@ -27,7 +27,6 @@ export default function ClinicHeader() {
   }, [])
 
   return <>
-    <AnnouncementBar />
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="nav-shell">
         <a className="brand" href="#home" aria-label={`${clinic.name} home`} onClick={() => setMenuOpen(false)}>

@@ -24,14 +24,6 @@ export const clinic = {
   ],
   appointmentMethod: 'Appointments are available by call or message only.',
   disclaimer: 'The information on this website is for general informational purposes only and does not replace professional medical consultation, diagnosis or treatment.',
-  offer: {
-    enabled: true,
-    title: 'Geriatric Week',
-    dateLabel: '30 Nov to 5 Dec',
-    discount: '15% off consultation',
-    eligibility: 'For patients aged 65+',
-    cta: 'Call to claim',
-  },
   services: [
     {
       id: 'diabetes',
@@ -101,10 +93,10 @@ export const clinic = {
     { question: 'Does the website provide emergency service information?', answer: 'Emergency availability is not listed on this website. For appointments and clinic enquiries, contact the clinic directly.' },
   ],
   photos: [
-    { title: 'Doctor portrait', label: 'Replace with an approved portrait of Dr. Jinal Jain', shape: 'portrait' },
-    { title: 'Consultation room', label: 'Replace with a real clinic consultation-room photo', shape: 'landscape' },
-    { title: 'Reception', label: 'Replace with a real reception photo', shape: 'square' },
-    { title: 'Clinic interior', label: 'Replace with a real clinic interior photo', shape: 'landscape' },
+    { title: 'Dr. Jinal Jain', label: 'Dr. Jinal Jain at the clinic', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-dr-image-9ZwgsaKocubX1iJJzo5M7isw7jSVPh.webp', alt: 'Dr. Jinal Jain seated in her clinic office', shape: 'portrait' },
+    { title: 'Consultation room', label: 'A calm, private consultation space', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-2-sym2an0gutCH1AaXponoJH0U1H4Qd3.webp', alt: 'Clean clinic examination room with a counter and sink', shape: 'landscape' },
+    { title: 'Meet the doctor', label: 'Dr. Jinal Jain, family physician', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dr-image-5QERM8JanB9sof007IxXDeKUwC1Skw.webp', alt: 'Dr. Jinal Jain wearing a stethoscope', shape: 'square' },
+    { title: 'Clinic office', label: 'A welcoming space for your visit', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-aBZ1tWJtByWo0TGPEtor3DZChnFiMD.webp', alt: 'Consultation desk and chairs inside the clinic', shape: 'landscape' },
   ],
   reviews: {
     placeholder: 'Patient reviews will be added here once real reviews and permission to publish them are provided.',

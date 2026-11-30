@@ -9,7 +9,6 @@ import {
   GallerySection,
   HeroSection,
   JourneySection,
-  OfferSection,
   ReviewsSection,
   ServicesSection,
   WhySection,
@@ -28,7 +27,6 @@ export default function ClinicSite() {
     <ClinicHeader />
     <main id="main-content">
       <HeroSection />
-      <OfferSection />
       <DoctorSection />
       <ServicesSection />
       <WhySection />
@@ -49,7 +47,7 @@ export default function ClinicSite() {
           <div className="footer-contact"><p className="footer-heading">Get in touch</p><p>{clinic.address.lines.map((line) => <span key={line}>{line}<br /></span>)}</p><p><ContactLink channel="call" href={clinic.phoneLink} className="footer-phone">{clinic.phone}</ContactLink><br /><a href={`mailto:${clinic.email}`}>{clinic.email}</a></p><ContactLink channel="directions" href={directionsUrl} target="_blank" className="text-action">Get directions</ContactLink></div>
         </div>
         <div className="footer-disclaimer"><ShieldCheck aria-hidden="true" /><p>{clinic.disclaimer}</p></div>
-        <div className="footer-bottom"><p>© {new Date().getFullYear()} {clinic.name}. All rights reserved.</p><p>{clinic.secondaryTagline}</p></div>
+        <div className="footer-bottom"><p>© {clinic.name}. All rights reserved.</p><p>{clinic.secondaryTagline}</p></div>
       </div>
     </footer>
     <MobileActionBar />

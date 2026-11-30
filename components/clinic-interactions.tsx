@@ -3,7 +3,7 @@
 import { useEffect, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'framer-motion'
 import { track } from '@vercel/analytics'
-import { ArrowDownRight, ArrowRight, Check, ChevronDown, Clock3, HeartPulse, Menu, MessageCircle, Phone, X } from 'lucide-react'
+import { ArrowDownRight, ArrowRight, Check, ChevronDown, Clock3, MessageCircle, Phone } from 'lucide-react'
 import { clinic, directionsUrl } from '@/lib/clinic-content'
 
 export function MotionProvider({ children }: { children: ReactNode }) {
@@ -40,23 +40,6 @@ export function StatusBadge() {
   }, [])
 
   return <span className={`status-badge ${status?.open ? 'is-open' : 'is-closed'}`} aria-live="polite"><span className="status-dot" />{status ? status.message : 'Clinic hours · IST'}</span>
-}
-
-export function AnnouncementBar() {
-  const [visible, setVisible] = useState<boolean>(clinic.offer.enabled)
-  if (!visible) return null
-  return <div className="announcement-bar"><p><span className="announcement-kicker">{clinic.offer.title}</span><span>{clinic.offer.dateLabel} · {clinic.offer.discount} for age 65+</span></p><ContactLink channel="call" href={clinic.phoneLink} className="announcement-link">{clinic.offer.cta}<ArrowRight aria-hidden="true" /></ContactLink><button className="announcement-close" onClick={() => setVisible(false)} aria-label="Dismiss seasonal announcement"><X aria-hidden="true" /></button></div>
-}
-
-export function OfferCard() {
-  const [visible, setVisible] = useState<boolean>(clinic.offer.enabled)
-  if (!visible) return null
-  return <motion.aside className="offer-card" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} aria-label={`${clinic.offer.title} offer`}>
-    <div className="offer-stamp" aria-hidden="true"><HeartPulse /></div>
-    <div className="offer-copy"><span className="eyebrow">{clinic.offer.title} · {clinic.offer.dateLabel}</span><h2>{clinic.offer.discount}</h2><p>{clinic.offer.eligibility}. Call the clinic to ask about the offer.</p></div>
-    <ContactLink channel="call" href={clinic.phoneLink} className="text-action">{clinic.offer.cta}<ArrowRight aria-hidden="true" /></ContactLink>
-    <button className="offer-close" onClick={() => setVisible(false)} aria-label="Dismiss Geriatric Week offer"><X aria-hidden="true" /></button>
-  </motion.aside>
 }
 
 export function ServiceExplorer() {

@@ -4,7 +4,7 @@ import { useRef } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Clock3, MapPin, MessageCircle, Phone, Quote, Stethoscope } from 'lucide-react'
 import { clinic, directionsUrl, mapEmbedUrl } from '@/lib/clinic-content'
-import { ContactLink, FaqAccordion, OfferCard, Reveal, ServiceExplorer, StatusBadge } from '@/components/clinic-interactions'
+import { ContactLink, FaqAccordion, Reveal, ServiceExplorer, StatusBadge } from '@/components/clinic-interactions'
 
 function HeroPhoto() {
   const ref = useRef<HTMLDivElement>(null)
@@ -12,7 +12,7 @@ function HeroPhoto() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
   const y = useTransform(scrollYProgress, [0, 1], [reduceMotion ? 0 : -16, reduceMotion ? 0 : 16])
   return <motion.figure ref={ref} className="hero-portrait-wrap" style={{ y }}>
-    <div className="portrait-placeholder hero-portrait" role="img" aria-label="Placeholder for a real portrait of Dr. Jinal Jain"><span className="placeholder-label"><Stethoscope aria-hidden="true" /> Doctor portrait · replace with approved clinic photo</span><span className="portrait-initials" aria-hidden="true">JJ</span><span className="portrait-caption">A real portrait of Dr. Jinal Jain belongs here</span></div>
+    <img className="hero-portrait" src={clinic.photos[0].src} alt={clinic.photos[0].alt} />
     <figcaption className="portrait-index"><span>01</span><span>Meet your family physician</span></figcaption>
   </motion.figure>
 }
@@ -28,13 +28,9 @@ export function HeroSection() {
   </div><a className="hero-scroll" href="#doctor"><span>Explore the clinic</span><ArrowDown aria-hidden="true" /></a></section>
 }
 
-export function OfferSection() {
-  return <section className="offer-section"><div className="container"><OfferCard /></div></section>
-}
-
 export function DoctorSection() {
   return <section className="doctor-section section-pad" id="doctor"><div className="container doctor-grid">
-    <Reveal className="doctor-image-column"><div className="portrait-placeholder doctor-portrait" role="img" aria-label="Placeholder for an approved portrait of Dr. Jinal Jain"><span className="placeholder-label"><Stethoscope aria-hidden="true" /> Real doctor portrait to be supplied</span><span className="portrait-initials" aria-hidden="true">JJ</span></div><p className="image-caption">Photography placeholder · use an approved clinic portrait</p></Reveal>
+    <Reveal className="doctor-image-column"><img className="doctor-portrait" src={clinic.photos[2].src} alt={clinic.photos[2].alt} /><p className="image-caption">Dr. Jinal Jain · General and Family Physician</p></Reveal>
     <Reveal className="doctor-copy" delay={0.08}><p className="eyebrow"><span className="eyebrow-line" />YOUR FAMILY PHYSICIAN</p><h2>Meet <em>Dr. Jinal Jain</em></h2><p className="doctor-lead">General and Family Physician</p><div className="credential-row">{clinic.qualifications.map((qualification) => <span className="credential-badge" key={qualification}><Check aria-hidden="true" />{qualification}</span>)}</div><p className="body-copy">Dr. Jinal Jain holds an MBBS from MUHS and a DNB (MD) in Family Medicine.</p><p className="body-copy">The clinic’s focus is family medicine and consultation across the care areas listed on this page.</p><blockquote className="doctor-quote"><Quote aria-hidden="true" /><p>{clinic.tagline}</p></blockquote></Reveal>
   </div></section>
 }
@@ -56,7 +52,7 @@ export function ReviewsSection() {
 }
 
 export function GallerySection() {
-  return <section className="gallery-section section-pad" id="gallery"><div className="container"><Reveal className="section-intro"><p className="eyebrow"><span className="eyebrow-line" />A LOOK INSIDE</p><h2>A place to feel <em>at ease.</em></h2><p>Clinic photographs will help you know what to expect when you arrive.</p></Reveal><div className="gallery-grid">{clinic.photos.map((photo, index) => <Reveal className={`gallery-item gallery-item-${photo.shape}`} key={photo.title} delay={index * 0.05}><div className={`gallery-placeholder gallery-placeholder-${index + 1}`} role="img" aria-label={`${photo.title} photo placeholder`}><span className="gallery-number">0{index + 1}</span><span className="placeholder-label"><MapPin aria-hidden="true" />{photo.label}</span></div><p>{photo.title}</p></Reveal>)}</div></div></section>
+  return <section className="gallery-section section-pad" id="gallery"><div className="container"><Reveal className="section-intro"><p className="eyebrow"><span className="eyebrow-line" />A LOOK INSIDE</p><h2>A place to feel <em>at ease.</em></h2><p>Clinic photographs will help you know what to expect when you arrive.</p></Reveal><div className="gallery-grid">{clinic.photos.map((photo, index) => <Reveal className={`gallery-item gallery-item-${photo.shape}`} key={photo.title} delay={index * 0.05}><div className={`gallery-photo gallery-photo-${index + 1}`}><img src={photo.src} alt={photo.alt} loading="lazy" /><span className="gallery-number">0{index + 1}</span></div><p>{photo.title}</p></Reveal>)}</div></div></section>
 }
 
 export function FaqSection() {
