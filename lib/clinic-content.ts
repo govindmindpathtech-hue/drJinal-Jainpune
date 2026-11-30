@@ -1,0 +1,107 @@
+export const clinic = {
+  name: "Dr. Jain's Family Health Center",
+  doctor: 'Dr. Jinal Jain',
+  designation: 'General and Family Physician',
+  qualifications: ['MBBS (MUHS)', 'DNB (MD) – Family Medicine'],
+  tagline: 'Care for Every Age, Every Stage.',
+  secondaryTagline: 'Your Health, Our Priority',
+  phone: '+91 74105 92065',
+  phoneLink: 'tel:+917410592065',
+  whatsappLink: 'https://wa.me/917410592065',
+  email: 'Drjainhealthcarecenter@gmail.com',
+  address: {
+    short: 'Shop No. 22, Platinum 9 Mall, Ground Floor, No. 52/5, Sr. 1, Pashan-Sus Road, near Audi Showroom, Baner, Pune, Maharashtra 411045',
+    lines: [
+      'Shop No. 22, Platinum 9 Mall, Ground Floor',
+      'No. 52/5, Sr. 1, Pashan-Sus Road, near Audi Showroom',
+      'Baner, Pune, Maharashtra 411045, India',
+    ],
+    mapQuery: 'Shop No. 22, Platinum 9 Mall, Ground Floor, No. 52/5, Sr. 1, Pashan-Sus Road, Baner, Pune, Maharashtra 411045',
+  },
+  hours: [
+    { label: 'Morning', start: '10:00 AM', end: '2:00 PM', startMinutes: 600, endMinutes: 840 },
+    { label: 'Evening', start: '4:00 PM', end: '8:00 PM', startMinutes: 960, endMinutes: 1200 },
+  ],
+  appointmentMethod: 'Appointments are available by call or message only.',
+  services: [
+    {
+      id: 'diabetes',
+      short: 'Diabetes & Lifestyle',
+      title: 'Diabetes & Lifestyle Management',
+      description: 'Consultations for diabetes and lifestyle-related concerns.',
+      services: ['Diabetes', 'Hypertension', 'Obesity & metabolic syndrome', 'Weight management', 'Lifestyle counselling', 'Nutrition & diet counselling'],
+    },
+    {
+      id: 'family',
+      short: 'Family Care',
+      title: 'Family & General Healthcare',
+      description: 'General physician consultation and family medicine across life stages.',
+      services: ['General physician consultation', 'Family medicine', 'Child & adolescent health', "Women's health", 'Preconception care', 'Geriatric care', 'Preventive health check-ups'],
+    },
+    {
+      id: 'chronic',
+      short: 'Chronic Care',
+      title: 'Chronic Disease Management',
+      description: 'Medical consultations for ongoing and chronic health concerns.',
+      services: ['Thyroid & hormonal disorders', 'Kidney health / CKD', 'Liver health, fatty liver & hepatitis', 'Heart-health risk assessment', 'Bone & joint care'],
+    },
+    {
+      id: 'acute',
+      short: 'Acute Care',
+      title: 'Acute & Infectious Disease Care',
+      description: 'Consultations for common acute concerns and infections.',
+      services: ['Fever & infections', 'Respiratory diseases', 'Gastrointestinal disorders', 'Skin & hair concerns', 'Allergy care'],
+    },
+    {
+      id: 'preventive',
+      short: 'Preventive',
+      title: 'Preventive & Specialised Healthcare',
+      description: 'Preventive health guidance, tests, and medical documentation.',
+      services: ['Adult vaccination', 'Travel health guidance', 'Vaccination counselling', 'Pre-employment medical & fitness certificates', 'Lab test guidance', 'Medical report interpretation', 'Medication review'],
+    },
+    {
+      id: 'additional',
+      short: 'Additional Care',
+      title: 'Additional Medical Care',
+      description: 'Additional care and guidance as listed by the clinic.',
+      services: ['Minor procedures', 'Wound care', 'Suturing & dressing', 'Mental health guidance', 'Stress management'],
+    },
+  ],
+  reasons: [
+    { number: '01', title: 'Qualified family physician', detail: 'MBBS (MUHS) and DNB (MD) in Family Medicine.' },
+    { number: '02', title: 'Care across life stages', detail: 'Family medicine guided by the promise: Care for Every Age, Every Stage.' },
+    { number: '03', title: 'A Baner clinic', detail: 'Located at Platinum 9 Mall on Pashan-Sus Road.' },
+    { number: '04', title: 'Appointment by conversation', detail: 'Call or message the clinic to arrange a consultation.' },
+    { number: '05', title: 'Everyday and ongoing care', detail: 'Consultation categories include general, acute, and chronic care.' },
+    { number: '06', title: 'Clear clinic hours', detail: 'Morning and evening consultation hours are listed before you visit.' },
+  ],
+  journey: [
+    { number: '01', title: 'Get in touch', detail: 'Call or message the clinic with your enquiry.' },
+    { number: '02', title: 'Schedule your visit', detail: 'Arrange an appointment with the clinic team.' },
+    { number: '03', title: 'Medical consultation', detail: 'Meet Dr. Jinal Jain at the health center.' },
+    { number: '04', title: 'Ongoing guidance', detail: 'Discuss next steps during your consultation.' },
+  ],
+  faqs: [
+    { question: 'Who is Dr. Jinal Jain?', answer: 'Dr. Jinal Jain is a General and Family Physician with an MBBS (MUHS) and a DNB (MD) in Family Medicine.' },
+    { question: 'Where is the health center?', answer: 'Shop No. 22, Platinum 9 Mall, Ground Floor, No. 52/5, Sr. 1, Pashan-Sus Road, near Audi Showroom, Baner, Pune, Maharashtra 411045.' },
+    { question: 'What are the consultation hours?', answer: 'Morning consultations are from 10:00 AM to 2:00 PM. Evening consultations are from 4:00 PM to 8:00 PM.' },
+    { question: 'How do I make an appointment?', answer: 'Appointments are arranged by call or message. Call +91 74105 92065 or message the clinic on WhatsApp.' },
+    { question: 'Can I book an appointment on this website?', answer: 'No. Appointments are available by call or message only. Use the call or WhatsApp links on this page to contact the clinic.' },
+    { question: 'What services can I ask about?', answer: 'The listed consultation categories include diabetes and lifestyle management, family and general healthcare, chronic disease management, acute and infectious disease care, preventive and specialised healthcare, and additional medical care.' },
+    { question: 'Does the clinic offer geriatric care?', answer: 'Geriatric care is listed under Family & General Healthcare. Call or message the clinic to arrange an appointment.' },
+    { question: 'Does the website provide emergency service information?', answer: 'Emergency availability is not listed on this website. For appointments and clinic enquiries, contact the clinic directly.' },
+  ],
+  photos: [
+    { title: 'Dr. Jinal Jain', label: 'Dr. Jinal Jain at the clinic', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-dr-image-9ZwgsaKocubX1iJJzo5M7isw7jSVPh.webp', alt: 'Dr. Jinal Jain seated in her clinic office', shape: 'portrait' },
+    { title: 'Consultation room', label: 'A calm, private consultation space', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-2-sym2an0gutCH1AaXponoJH0U1H4Qd3.webp', alt: 'Clean clinic examination room with a counter and sink', shape: 'landscape' },
+    { title: 'Meet the doctor', label: 'Dr. Jinal Jain, family physician', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dr-image-5QERM8JanB9sof007IxXDeKUwC1Skw.webp', alt: 'Dr. Jinal Jain wearing a stethoscope', shape: 'square' },
+    { title: 'Clinic office', label: 'A welcoming space for your visit', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-aBZ1tWJtByWo0TGPEtor3DZChnFiMD.webp', alt: 'Consultation desk and chairs inside the clinic', shape: 'landscape' },
+  ],
+  reviews: {
+    placeholder: 'Patient reviews will be added here once real reviews and permission to publish them are provided.',
+    googleSearchUrl: 'https://www.google.com/search?q=Dr+Jain%27s+Family+Health+Center+Baner+Pune',
+  },
+} as const
+
+export const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(clinic.address.mapQuery)}`
+export const mapEmbedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(clinic.address.mapQuery)}&output=embed`
