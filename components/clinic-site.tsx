@@ -1,4 +1,4 @@
-import { HeartHandshake, ShieldCheck } from 'lucide-react'
+import { HeartHandshake } from 'lucide-react'
 import ClinicHeader from '@/components/clinic-header'
 import { ContactLink, MobileActionBar, MotionProvider } from '@/components/clinic-interactions'
 import { clinic, directionsUrl } from '@/lib/clinic-content'
@@ -46,7 +46,6 @@ export default function ClinicSite() {
           <div><p className="footer-heading">Explore</p><nav className="footer-links" aria-label="Footer navigation">{footerLinks.map(([label, href]) => <a href={href} key={href}>{label}</a>)}</nav></div>
           <div className="footer-contact"><p className="footer-heading">Get in touch</p><p>{clinic.address.lines.map((line) => <span key={line}>{line}<br /></span>)}</p><p><ContactLink channel="call" href={clinic.phoneLink} className="footer-phone">{clinic.phone}</ContactLink><br /><a href={`mailto:${clinic.email}`}>{clinic.email}</a></p><ContactLink channel="directions" href={directionsUrl} target="_blank" className="text-action">Get directions</ContactLink></div>
         </div>
-        <div className="footer-disclaimer"><ShieldCheck aria-hidden="true" /><p>{clinic.disclaimer}</p></div>
         <div className="footer-bottom"><p>© {clinic.name}. All rights reserved.</p><p>{clinic.secondaryTagline}</p></div>
       </div>
     </footer>

@@ -23,7 +23,6 @@ export const clinic = {
     { label: 'Evening', start: '4:00 PM', end: '8:00 PM', startMinutes: 960, endMinutes: 1200 },
   ],
   appointmentMethod: 'Appointments are available by call or message only.',
-  disclaimer: 'The information on this website is for general informational purposes only and does not replace professional medical consultation, diagnosis or treatment.',
   services: [
     {
       id: 'diabetes',
