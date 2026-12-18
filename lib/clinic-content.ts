@@ -92,7 +92,7 @@ export const clinic = {
     { question: 'Does the website provide emergency service information?', answer: 'Emergency availability is not listed on this website. For appointments and clinic enquiries, contact the clinic directly.' },
   ],
   photos: [
-    { title: 'Dr. Jinal Jain', label: 'Dr. Jinal Jain at the clinic', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-dr-image-9ZwgsaKocubX1iJJzo5M7isw7jSVPh.webp', alt: 'Dr. Jinal Jain seated in her clinic office', shape: 'portrait' },
+    { title: 'Dr. Jinal Jain', label: 'Dr. Jinal Jain at the clinic', src: '/hero-side-image.jpeg', alt: 'Dr. Jinal Jain at the clinic', shape: 'portrait' },
     { title: 'Consultation room', label: 'A calm, private consultation space', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-2-sym2an0gutCH1AaXponoJH0U1H4Qd3.webp', alt: 'Clean clinic examination room with a counter and sink', shape: 'landscape' },
     { title: 'Meet the doctor', label: 'Dr. Jinal Jain, family physician', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dr-image-5QERM8JanB9sof007IxXDeKUwC1Skw.webp', alt: 'Dr. Jinal Jain wearing a stethoscope', shape: 'square' },
     { title: 'Clinic office', label: 'A welcoming space for your visit', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-aBZ1tWJtByWo0TGPEtor3DZChnFiMD.webp', alt: 'Consultation desk and chairs inside the clinic', shape: 'landscape' },
