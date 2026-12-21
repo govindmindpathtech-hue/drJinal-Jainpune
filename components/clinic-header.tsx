@@ -36,7 +36,7 @@ export default function ClinicHeader() {
         <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav id="primary-navigation" className={`main-nav ${menuOpen ? 'nav-open' : ''}`} aria-label="Main navigation">
           {links.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
-          <ContactLink channel="call" href={clinic.phoneLink} className="button button-dark nav-call" ><span>Call Now</span><ArrowUpRight aria-hidden="true" /></ContactLink>
+          <ContactLink channel="call" href={clinic.phoneLink} className="button button-dark nav-call" ><span>Call: {clinic.phone}</span><ArrowUpRight aria-hidden="true" /></ContactLink>
         </nav>
       </div>
     </header>

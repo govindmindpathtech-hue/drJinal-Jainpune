@@ -4,6 +4,8 @@
 
 :root {
   color-scheme: light;
+  --font-display: Georgia;
+  --font-body: Arial;
   --maroon: #8b0f1a;
   --maroon-deep: #68101a;
   --maroon-bright: #b3121f;
@@ -97,6 +99,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .hero-tagline { margin: 0 0 11px; color: var(--maroon); font-size: 16px; font-weight: 650; }
 .hero-description { max-width: 470px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hero-phone { display: block; width: fit-content; margin-top: 12px; color: var(--maroon); font-size: 12px; font-weight: 700; }
 .hero-status-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 21px; }
 .status-badge { display: inline-flex; min-height: 26px; align-items: center; gap: 7px; padding: 0 9px; border: 1px solid rgba(96, 118, 106, .25); border-radius: 999px; color: var(--sage); background: rgba(96, 118, 106, .065); font-size: 10px; font-weight: 650; white-space: nowrap; }
 .status-badge.is-closed { border-color: rgba(139, 15, 26, .18); color: var(--maroon); background: rgba(139, 15, 26, .04); }
@@ -230,6 +233,13 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .contact-card-heading .eyebrow { display: block; font-size: 8px; }
 .contact-card-heading h3 { margin: 4px 0 0; font-family: var(--font-display), Georgia, serif; font-size: 25px; font-weight: 400; }
 .contact-card address { display: flex; flex-direction: column; gap: 3px; margin: 24px 0 26px; color: var(--muted); font-size: 11px; font-style: normal; line-height: 1.7; }
+.contact-clinic-name { display: block; margin-top: 18px; color: var(--ink); font-size: 12px; }
+.contact-details { display: grid; gap: 8px; margin: 0 0 12px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 11px; line-height: 1.65; }
+.contact-details div { display: grid; grid-template-columns: 58px minmax(0, 1fr); align-items: baseline; gap: 8px; }
+.contact-details dt { color: var(--muted); font-weight: 700; }
+.contact-details dd { margin: 0; overflow-wrap: anywhere; }
+.contact-details a { color: var(--maroon); }
+.contact-doctor { margin: 0 0 18px; color: var(--muted); font-size: 11px; line-height: 1.65; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .contact-actions .text-action { width: 100%; margin-top: 6px; }
 .location-card { display: grid; grid-template-rows: minmax(220px, 1fr) auto; gap: 13px; min-width: 0; }
@@ -259,6 +269,12 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 17px; color: rgba(255, 249, 243, .52); font-size: 9px; }
 .footer-bottom p { margin: 0; }
 .mobile-action-bar { display: none; }
+.policy-page { min-height: 55vh; padding: 80px 0; background: var(--cream); }
+.policy-content { max-width: 760px; }
+.policy-content h1 { margin: 18px 0 24px; color: var(--ink); font-family: var(--font-display), Georgia, serif; font-size: clamp(42px, 7vw, 64px); font-weight: 400; line-height: 1.05; }
+.policy-content h2 { margin: 28px 0 8px; color: var(--maroon); font-family: var(--font-display), Georgia, serif; font-size: 24px; font-weight: 400; }
+.policy-content p { color: var(--muted); font-size: 13px; line-height: 1.8; }
+.policy-content a { color: var(--maroon); font-weight: 700; }
 
 @media (min-width: 1440px) {
   .hero { padding-top: 84px; }

@@ -1,7 +1,7 @@
 import ClinicSite from '@/components/clinic-site'
 import { clinic } from '@/lib/clinic-content'
 
-const clinicUrl = 'https://drjainshealthclinic.in'
+const clinicUrl = 'https://www.drjainshealthclinic.in'
 
 const structuredData = {
   '@context': 'https://schema.org',
@@ -27,6 +27,12 @@ const structuredData = {
         '@type': 'PropertyValue',
         name: `${slot.label} consultation hours`,
         value: `${slot.start} to ${slot.end}`,
+      })),
+      openingHoursSpecification: clinic.hours.map((slot) => ({
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: slot.label === 'Morning' ? '10:00' : '16:00',
+        closes: slot.label === 'Morning' ? '14:00' : '20:00',
       })),
       medicalSpecialty: 'Family medicine',
       areaServed: { '@type': 'Place', name: 'Baner, Pune, Maharashtra, India' },

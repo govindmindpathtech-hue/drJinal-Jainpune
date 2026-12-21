@@ -1,29 +1,30 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { DM_Serif_Display, Manrope } from 'next/font/google'
 import './globals.css'
 
-const displayFont = DM_Serif_Display({ subsets: ['latin'], weight: '400', variable: '--font-display', display: 'swap' })
-const bodyFont = Manrope({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-body', display: 'swap' })
-
 export const metadata: Metadata = {
-  metadataBase: new URL('https://drjainshealthclinic.in'),
-  title: "Dr. Jinal Jain | Family Physician in Baner, Pune",
-  description: "Meet Dr. Jinal Jain, General and Family Physician at Dr. Jain's Family Health Center in Baner, Pune. Call or message to arrange an appointment.",
-  keywords: ['family physician in Baner Pune', 'diabetes doctor Baner', 'geriatric care Pune', 'general physician Baner'],
-  alternates: { canonical: '/' },
+  metadataBase: new URL('https://www.drjainshealthclinic.in'),
+  title: "Dr. Jain's Family Health Center | Family Physician in Baner, Pune",
+  description: 'Consult Dr. Jinal Jain (MBBS, DNB Family Medicine) at Dr. Jain\'s Family Health Center, Baner, Pune for diabetes, family, acute & chronic care. Call +91 74105 92065.',
+  keywords: ['family physician in Baner Pune', 'family doctor Pashan Pune', 'diabetes doctor Sus Road', 'geriatric care Balewadi', 'Pancard Club Road physician'],
+  alternates: { canonical: 'https://www.drjainshealthclinic.in/' },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://drjainshealthclinic.in/',
+    url: 'https://www.drjainshealthclinic.in/',
     siteName: "Dr. Jain's Family Health Center",
-    title: 'Dr. Jinal Jain | Family Physician in Baner, Pune',
-    description: "Family medicine consultations at Dr. Jain's Family Health Center in Baner, Pune. Appointments by call or message.",
+    title: "Dr. Jain's Family Health Center | Family Physician in Baner, Pune",
+    description: 'Consult Dr. Jinal Jain (MBBS, DNB Family Medicine) at Dr. Jain\'s Family Health Center, Baner, Pune for diabetes, family, acute & chronic care. Call +91 74105 92065.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dr. Jinal Jain | Family Physician in Baner, Pune',
-    description: "Family medicine consultations in Baner, Pune. Appointments by call or message.",
+    title: "Dr. Jain's Family Health Center | Family Physician in Baner, Pune",
+    description: 'Consult Dr. Jinal Jain (MBBS, DNB Family Medicine) in Baner, Pune for family, diabetes, acute and chronic care.',
+  },
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/favicon.ico',
+    apple: '/apple-icon.png',
   },
 }
 
@@ -36,7 +37,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="en-IN">
-    <body className={`${displayFont.variable} ${bodyFont.variable}`}>
+    <body>
       {children}
       {process.env.NODE_ENV === 'production' && <Analytics />}
     </body>

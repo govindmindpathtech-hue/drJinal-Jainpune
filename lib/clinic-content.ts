@@ -82,25 +82,21 @@ export const clinic = {
     { number: '04', title: 'Ongoing guidance', detail: 'Discuss next steps during your consultation.' },
   ],
   faqs: [
-    { question: 'Who is Dr. Jinal Jain?', answer: 'Dr. Jinal Jain is a General and Family Physician with an MBBS (MUHS) and a DNB (MD) in Family Medicine.' },
-    { question: 'Where is the health center?', answer: 'Shop No. 22, Platinum 9 Mall, Ground Floor, No. 52/5, Sr. 1, Pashan-Sus Road, near Audi Showroom, Baner, Pune, Maharashtra 411045.' },
-    { question: 'What are the consultation hours?', answer: 'Morning consultations are from 10:00 AM to 2:00 PM. Evening consultations are from 4:00 PM to 8:00 PM.' },
-    { question: 'How do I make an appointment?', answer: 'Appointments are arranged by call or message. Call +91 74105 92065 or message the clinic on WhatsApp.' },
-    { question: 'Can I book an appointment on this website?', answer: 'No. Appointments are available by call or message only. Use the call or WhatsApp links on this page to contact the clinic.' },
-    { question: 'What services can I ask about?', answer: 'The listed consultation categories include diabetes and lifestyle management, family and general healthcare, chronic disease management, acute and infectious disease care, preventive and specialised healthcare, and additional medical care.' },
-    { question: 'Does the clinic offer geriatric care?', answer: 'Geriatric care is listed under Family & General Healthcare. Call or message the clinic to arrange an appointment.' },
-    { question: 'Does the website provide emergency service information?', answer: 'Emergency availability is not listed on this website. For appointments and clinic enquiries, contact the clinic directly.' },
+    { question: 'Who is Dr. Jinal Jain?', answer: 'Dr. Jinal Jain is a General and Family Physician with an MBBS (MUHS) and DNB (MD) in Family Medicine.' },
+    { question: 'Where is the health center?', answer: 'Dr. Jain\'s Family Health Center is at Shop No. 22, Platinum 9 Mall, Ground Floor, No. 52/5, Sr. 1, Pashan-Sus Road, near Audi Showroom, Baner, Pune, Maharashtra 411045. It serves patients from Baner, Pashan, Sus Road, Balewadi, and Pancard Club Road.' },
+    { question: 'What are the consultation hours?', answer: 'Morning consultations are from 10:00 AM to 2:00 PM IST, and evening consultations are from 4:00 PM to 8:00 PM IST. Please call or message the clinic to confirm availability.' },
+    { question: 'How do I make an appointment?', answer: 'Appointments are arranged by call or message. Call +91 74105 92065 or use the WhatsApp link on this website to contact the clinic.' },
+    { question: 'Can I book an appointment on this website?', answer: 'No. This website does not provide online booking or appointment forms. Please call +91 74105 92065 or message the clinic on WhatsApp to arrange a visit.' },
+    { question: 'What services can I ask about?', answer: 'The clinic lists consultations for diabetes and lifestyle management, family and general healthcare, chronic disease management, acute and infectious concerns, preventive and specialised healthcare, and additional medical care. Availability and suitability should be discussed directly with Dr. Jinal Jain.' },
+    { question: 'Does the clinic offer geriatric care?', answer: 'Geriatric care is listed under the clinic\'s Family & General Healthcare services. This includes consultation for elderly patients; call or message +91 74105 92065 to discuss an appointment and the care needed.' },
+    { question: 'Does the website provide emergency service information?', answer: 'No emergency medical availability or response service is advertised on this website. If you or someone else is experiencing a medical emergency, call your local emergency number or go immediately to the nearest hospital emergency department.' },
   ],
   photos: [
-    { title: 'Dr. Jinal Jain', label: 'Dr. Jinal Jain at the clinic', src: '/hero-side-image.jpeg', alt: 'Dr. Jinal Jain at the clinic', shape: 'portrait' },
-    { title: 'Consultation room', label: 'A calm, private consultation space', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-2-sym2an0gutCH1AaXponoJH0U1H4Qd3.webp', alt: 'Clean clinic examination room with a counter and sink', shape: 'landscape' },
-    { title: 'Meet the doctor', label: 'Dr. Jinal Jain, family physician', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dr-image-5QERM8JanB9sof007IxXDeKUwC1Skw.webp', alt: 'Dr. Jinal Jain wearing a stethoscope', shape: 'square' },
-    { title: 'Clinic office', label: 'A welcoming space for your visit', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/clinic-image-aBZ1tWJtByWo0TGPEtor3DZChnFiMD.webp', alt: 'Consultation desk and chairs inside the clinic', shape: 'landscape' },
+    { title: 'Dr. Jinal Jain', label: 'Dr. Jinal Jain at the clinic', src: '/hero-side-image.webp', alt: 'Dr. Jinal Jain Family Physician in Baner Pune', shape: 'portrait' },
+    { title: 'Consultation room', label: 'A calm, private consultation space', src: '/clinic-consultation-room.webp', alt: 'Consultation room at Dr. Jain\'s Family Health Center Baner', shape: 'landscape' },
+    { title: 'Meet the doctor', label: 'Dr. Jinal Jain, family physician', src: '/meet-dr-jinal-jain.webp', alt: 'Dr. Jinal Jain MBBS DNB Family Medicine in Pune', shape: 'square' },
+    { title: 'Clinic office', label: 'A welcoming space for your visit', src: '/clinic-office.webp', alt: 'Reception and consultation area at Dr. Jain\'s Family Health Center in Baner', shape: 'landscape' },
   ],
-  reviews: {
-    placeholder: 'Patient reviews will be added here once real reviews and permission to publish them are provided.',
-    googleSearchUrl: 'https://www.google.com/search?q=Dr+Jain%27s+Family+Health+Center+Baner+Pune',
-  },
 } as const
 
 export const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(clinic.address.mapQuery)}`

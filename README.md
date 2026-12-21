@@ -4,7 +4,7 @@ A responsive, single-page clinic website built with the Next.js App Router, Type
 
 ## Editing clinic content
 
-Clinic details live in one place: `lib/clinic-content.ts`. Edit that file to update contact details, address, consultation hours, service categories, FAQs, the patient journey, review placeholder, and gallery photos. The gallery photo entries use the clinic-provided image URLs and include descriptive alt text.
+Clinic details live in one place: `lib/clinic-content.ts`. Edit that file to update contact details, address, consultation hours, service categories, FAQs, the patient journey, and gallery photos. Gallery photo entries use local WebP assets and include descriptive alt text.
 
 The website does not collect appointment requests or provide online booking. Calls, WhatsApp messages, and directions are linked directly; contact clicks emit Vercel Analytics events (`clinic_call_click`, `clinic_whatsapp_click`, and `clinic_directions_click`).
 

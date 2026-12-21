@@ -72,7 +72,7 @@ export function FaqAccordion() {
     const answerId = `faq-answer-${index}`
     return <article className={`faq-item ${open ? 'is-open' : ''}`} key={item.question}>
       <h3><button type="button" className="faq-trigger" aria-expanded={open} aria-controls={answerId} onClick={() => setOpenIndex(open ? null : index)}><span className="faq-number">{String(index + 1).padStart(2, '0')}</span><span>{item.question}</span><ChevronDown aria-hidden="true" /></button></h3>
-      <AnimatePresence initial={false}>{open && <motion.div id={answerId} className="faq-answer" key="answer" initial={reduceMotion ? false : { height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={reduceMotion ? undefined : { height: 0, opacity: 0 }} transition={{ duration: reduceMotion ? 0 : 0.25 }}><p>{item.answer}</p></motion.div>}</AnimatePresence>
+      <AnimatePresence initial={false}><motion.div id={answerId} className={`faq-answer ${open ? 'is-open' : ''}`} key="answer" initial={false} animate={{ height: open ? 'auto' : 0, opacity: open ? 1 : 0 }} transition={{ duration: reduceMotion ? 0 : 0.25 }}><p>{item.answer}</p></motion.div></AnimatePresence>
     </article>
   })}</div>
 }
