@@ -2,7 +2,6 @@
 
 import { useEffect, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'framer-motion'
-import { track } from '@vercel/analytics'
 import { ArrowDownRight, ArrowRight, Check, ChevronDown, Clock3, MessageCircle, Phone } from 'lucide-react'
 import { clinic, directionsUrl } from '@/lib/clinic-content'
 
@@ -15,8 +14,8 @@ export function Reveal({ children, className = '', delay = 0 }: { children: Reac
   return <motion.div className={className} initial={reduceMotion ? false : { opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: reduceMotion ? 0 : 0.55, delay }}>{children}</motion.div>
 }
 
-export function ContactLink({ href, channel, className, children, target }: { href: string; channel: 'call' | 'whatsapp' | 'directions'; className: string; children: ReactNode; target?: '_blank' }) {
-  return <a href={href} className={className} target={target} rel={target ? 'noreferrer' : undefined} onClick={() => track(`clinic_${channel}_click`)}>{children}</a>
+export function ContactLink({ href, channel: _channel, className, children, target }: { href: string; channel: 'call' | 'whatsapp' | 'directions'; className: string; children: ReactNode; target?: '_blank' }) {
+  return <a href={href} className={className} target={target} rel={target ? 'noreferrer' : undefined}>{children}</a>
 }
 
 export function StatusBadge() {

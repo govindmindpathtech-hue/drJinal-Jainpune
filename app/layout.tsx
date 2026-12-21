@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
@@ -22,9 +21,9 @@ export const metadata: Metadata = {
     description: 'Consult Dr. Jinal Jain (MBBS, DNB Family Medicine) in Baner, Pune for family, diabetes, acute and chronic care.',
   },
   icons: {
-    icon: '/icon.svg',
-    shortcut: '/favicon.ico',
-    apple: '/apple-icon.png',
+    icon: '/dr-logo.jpeg',
+    shortcut: '/dr-logo.jpeg',
+    apple: '/dr-logo.jpeg',
   },
 }
 
@@ -39,7 +38,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return <html lang="en-IN">
     <body>
       {children}
-      {process.env.NODE_ENV === 'production' && <Analytics />}
     </body>
   </html>
 }

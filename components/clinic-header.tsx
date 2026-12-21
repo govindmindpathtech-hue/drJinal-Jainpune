@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { ArrowUpRight, HeartHandshake, Menu, X } from 'lucide-react'
+import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { clinic } from '@/lib/clinic-content'
 import { ContactLink } from '@/components/clinic-interactions'
 
@@ -30,7 +30,7 @@ export default function ClinicHeader() {
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="nav-shell">
         <a className="brand" href="#home" aria-label={`${clinic.name} home`} onClick={() => setMenuOpen(false)}>
-          <span className="brand-mark"><HeartHandshake aria-hidden="true" /></span>
+          <span className="brand-mark"><img src="/dr-logo.jpeg" alt="" /></span>
           <span className="brand-copy"><strong>{clinic.name}</strong><small>{clinic.tagline}</small></span>
         </a>
         <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
