@@ -8,7 +8,7 @@ export const clinic = {
   phone: '+91 74105 92065',
   phoneLink: 'tel:+917410592065',
   whatsappLink: 'https://wa.me/917410592065',
-  email: 'Drjainhealthcarecenter@gmail.com',
+  email: 'drjainhealthcenter@gmail.com',
   address: {
     short: 'Shop No. 22, Platinum 9 Mall, Ground Floor, No. 52/5, Sr. 1, Pashan-Sus Road, near Audi Showroom, Baner, Pune, Maharashtra 411045',
     lines: [

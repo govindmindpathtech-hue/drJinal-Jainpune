@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
         <h2>How information is used</h2>
         <p>Information submitted to the clinic is used to respond to enquiries, arrange consultations, and provide patient care where applicable. This website does not promise or guarantee a particular outcome from sharing information.</p>
         <h2>Contact</h2>
-        <p>For privacy questions or requests, contact <a href="mailto:Drjainhealthcarecenter@gmail.com">Drjainhealthcarecenter@gmail.com</a> or call <a href="tel:+917410592065">+91 74105 92065</a>.</p>
+        <p>For privacy questions or requests, contact <a href="mailto:drjainhealthcenter@gmail.com">drjainhealthcenter@gmail.com</a> or call <a href="tel:+917410592065">+91 74105 92065</a>.</p>
       </div>
     </main>
     <ClinicFooter />
